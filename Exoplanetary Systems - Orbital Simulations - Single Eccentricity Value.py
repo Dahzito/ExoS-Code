@@ -1,3 +1,14 @@
+# NOTE: THIS CODE IS CURRENTLY BROKEN AND NOT SUITABLE TO USE IN ORBITAL SIMULATIONS OF EXOPLANETS
+#       FIXES PLANNED:
+#       - Add proper error propagation to all measurements using Monte-Carlos simulations
+#       - Use the yoshida_integrator module to properly fix the while loop of the simulation (by using the .advance() module inside the loop and call the Yoshida integrator once before it)
+#       - Store all the values to then be used on plotting
+#
+#       IMPORTANT: STILL NEED TO CHANGE THE CODE SO IT ONLY USES ONE ECCENTRICITY VALUE, NOT THREE
+
+# Time wasted by being rage-baited by AI because it just changes or replaces my WHOLE CODE with AI Slop code instead of just fixing the necessary...: 10 hours (approximately)
+# ^^Add more of the hours wasted because of this particular reason here.
+
 import builtins
 from math import*
 from sys import*
